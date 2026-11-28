@@ -2,7 +2,7 @@
 
 #' Complete list of palettes.
 #'
-#' Use names(severance) to return all possible palette names. Current choices are:
+#' Use names(severance_palettes) to return all possible palette names. Current choices are:
 #' \code{Dinner}, \code{Half}, \code{Hell}, \code{HideAndSeek}, \code{Jazz01}, \code{Jazz02}, \code{TheYouYouAre}
 #' @export
 severance_palettes <- list(
@@ -55,6 +55,6 @@ severance_palette <-
 
     out <- switch(type,
                   continuous = grDevices::colorRampPalette(pal)(n),
-                  discrete = pal[1:n])
+                  discrete = pal[seq_len(n)])
     structure(out, class = "palette", name = name)
   }
