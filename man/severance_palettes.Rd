@@ -11,7 +11,7 @@ An object of class \code{list} of length 7.
 severance_palettes
 }
 \description{
-Use names(severance) to return all possible palette names. Current choices are:
+Use names(severance_palettes) to return all possible palette names. Current choices are:
 \code{Dinner}, \code{Half}, \code{Hell}, \code{HideAndSeek}, \code{Jazz01}, \code{Jazz02}, \code{TheYouYouAre}
 }
 \keyword{datasets}
